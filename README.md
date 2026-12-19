@@ -33,15 +33,15 @@ Announcements and the Cosmetics menu appears normal
 
 1. Get the most recent version of `LiquidGlassMod.dll` from the [releases](https://github.com/CallOfCreator/LiquidGlassMod/releases) tab.
 2. If you don't already have BepInEx set up, download and unzip the [latest release](https://builds.bepinex.dev/projects/bepinex_be/735/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.735%2B5fef357.zip) to where your copy of Among Us is installed. Run the game once to allow it to initialize BepInEx. It will take slightly longer to start up the first time. Exit back to the main menu.
-3. Copy both `LiquidGlassMod.dll` and [Reactor.dll](https://github.com/NuclearPowered/Reactor/releases) to `BepInEx/plugins`.
+3. Copy `LiquidGlassMod.dll` to `BepInEx/Plugins` folder
 4. Run the game. 
 
 > [!NOTE] 
-> There are some issues with MiraAPI currently
+> There are currently some issues with MiraAPI.\
+> As of v1.0.1, Liquid Glass no longer requires Reactor, meaning you can use the mod in vanilla lobbies!
 
 ## Credits 
 
-- [Reactor](https://github.com/NuclearPowered/Reactor): Main dependency used by the mod
 - [WanderingPix](https://github.com/WanderingPix): Easing methods found in `Utilities.cs`, as well as the `BoolConfigOption` class. He also had the idea of having the button reflections move with the cursor
 - [Soluna Software](https://opengameart.org/content/space-backgrounds-with-stars-and-nubular) for the nebula image used in MainMenu. 
 
