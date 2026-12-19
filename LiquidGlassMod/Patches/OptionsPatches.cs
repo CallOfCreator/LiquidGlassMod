@@ -135,7 +135,7 @@ public static class OptionsPatches
         foreach (var rollover in __instance.GetComponentsInChildren<ButtonRolloverHandler>(true))
         {
             var target = rollover.Target;
-            if (target.sprite != buttonSprite || target.size.x <= target.size.y)
+            if (!target || target.sprite != buttonSprite || target.size.x <= target.size.y)
                 continue;
 
             var button = rollover.GetComponent<PassiveButton>();
