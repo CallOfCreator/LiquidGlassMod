@@ -1,10 +1,8 @@
-using Reactor.Utilities.Attributes;
 using TMPro;
 using UnityEngine;
 
 namespace LiquidGlassMod.Components;
 
-[RegisterInIl2Cpp]
 public sealed class TabLens(IntPtr ptr) : MonoBehaviour(ptr)
 {
     public SpriteRenderer track = null!;

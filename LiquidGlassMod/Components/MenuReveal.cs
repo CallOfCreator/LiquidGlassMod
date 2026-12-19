@@ -1,9 +1,7 @@
-using Reactor.Utilities.Attributes;
 using UnityEngine;
 
 namespace LiquidGlassMod.Components;
 
-[RegisterInIl2Cpp]
 public sealed class MenuReveal(IntPtr ptr) : MonoBehaviour(ptr)
 {
     public Vector3 Scale;

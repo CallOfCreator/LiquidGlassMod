@@ -59,14 +59,16 @@ public static class MainMenuPatches
     [HarmonyPatch(typeof(DisconnectPopup), nameof(DisconnectPopup.SetText))]
     public static void DisconnectPopupSetTextPostfix(DisconnectPopup __instance)
     {
-        Utilities.HideCredits(__instance);
+        if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.HideCredits(__instance);
         Utilities.StyleAlert(__instance.transform);
     }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(DisconnectPopup), nameof(DisconnectPopup.OnDisable))]
-    public static void DisconnectPopupOnDisablePostfix(DisconnectPopup __instance) =>
-        Utilities.RestoreCredits(__instance);
+    public static void DisconnectPopupOnDisablePostfix(DisconnectPopup __instance) 
+    {
+            if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.RestoreCredits(__instance);
+    }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(GenericPopup), nameof(GenericPopup.Show))]

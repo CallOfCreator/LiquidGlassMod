@@ -14,23 +14,31 @@ public static class OptionsPatches
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(OptionsMenuBehaviour), nameof(OptionsMenuBehaviour.Open))]
-    public static void OptionsMenuBehaviourOpenPostfix(OptionsMenuBehaviour __instance) =>
-        Utilities.HideCredits(__instance);
+    public static void OptionsMenuBehaviourOpenPostfix(OptionsMenuBehaviour __instance)
+    {
+        if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.HideCredits(__instance);
+    }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(OptionsMenuBehaviour), nameof(OptionsMenuBehaviour.OnDisable))]
-    public static void OptionsMenuBehaviourOnDisablePostfix(OptionsMenuBehaviour __instance) =>
-        Utilities.RestoreCredits(__instance);
+    public static void OptionsMenuBehaviourOnDisablePostfix(OptionsMenuBehaviour __instance) 
+    {
+        if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.RestoreCredits(__instance);
+    }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(CreateGameOptions), nameof(CreateGameOptions.Show))]
-    public static void CreateGameOptionsShowPostfix(CreateGameOptions __instance) =>
-        Utilities.HideCredits(__instance);
+    public static void CreateGameOptionsShowPostfix(CreateGameOptions __instance) 
+    {
+        if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.HideCredits(__instance);
+    }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(CreateGameOptions), nameof(CreateGameOptions.OnDisable))]
-    public static void CreateGameOptionsOnDisablePostfix(CreateGameOptions __instance) =>
-        Utilities.RestoreCredits(__instance);
+    public static void CreateGameOptionsOnDisablePostfix(CreateGameOptions __instance) 
+    {
+            if (LiquidGlassModPlugin.IsReactorLoaded) Utilities.RestoreCredits(__instance);
+    }
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(HudManager), nameof(HudManager.Start))]

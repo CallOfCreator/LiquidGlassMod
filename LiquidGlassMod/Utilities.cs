@@ -1,6 +1,7 @@
+using System.Runtime.CompilerServices;
 using LiquidGlassMod.Components;
+using LiquidGlassMod.Extensions;
 using Reactor.Patches;
-using Reactor.Utilities.Extensions;
 using TMPro;
 using UnityEngine;
 
@@ -200,6 +201,7 @@ public static class Utilities
         }
     }
 
+    [MethodImpl(MethodImplOptions.NoInlining)]
     public static void HideCredits(Behaviour menu)
     {
         var credits = ReactorVersionShower.Text;

@@ -1,9 +1,7 @@
-using Reactor.Utilities.Attributes;
 using UnityEngine;
 
 namespace LiquidGlassMod.Components;
 
-[RegisterInIl2Cpp]
 public sealed class BubbleReveal(IntPtr ptr) : MonoBehaviour(ptr)
 {
     public const float StartScale = 0.92f;

@@ -1,9 +1,7 @@
-using Reactor.Utilities.Attributes;
 using UnityEngine;
 
 namespace LiquidGlassMod.Components;
 
-[RegisterInIl2Cpp]
 public sealed class GlassControl(IntPtr ptr) : MonoBehaviour(ptr)
 {
     public static PassiveButtonManager buttons = null!;

@@ -1,11 +1,9 @@
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
-using Reactor.Utilities.Attributes;
 using TMPro;
 using UnityEngine;
 
 namespace LiquidGlassMod.Components;
 
-[RegisterInIl2Cpp]
 public sealed class GlassPanel(IntPtr ptr) : MonoBehaviour(ptr)
 {
     public Material Glass = null!;
