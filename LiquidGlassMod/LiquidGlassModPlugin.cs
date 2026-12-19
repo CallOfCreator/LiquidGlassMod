@@ -9,7 +9,7 @@ using Reactor.Utilities;
 
 namespace LiquidGlassMod;
 
-[BepInAutoPlugin("com.callofcreator.liquidglass", "Liquid Glass Mod", "1.0.0")]
+[BepInAutoPlugin("com.callofcreator.liquidglass", "Liquid Glass Mod", "1.0.1")]
 [BepInProcess("Among Us.exe")]
 [BepInDependency(ReactorPlugin.Id, BepInDependency.DependencyFlags.SoftDependency)]
 public partial class LiquidGlassModPlugin : BasePlugin
